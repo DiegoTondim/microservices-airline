@@ -1,0 +1,94 @@
+# .NET Core
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.tmp
+*.log
+
+# Rider
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+
+# ASP.NET Core
+appsettings.Development.json
+
+# Test results
+TestResults/
+*.trx
+
+# Coverage
+coverage/
+*.coverage
+
+# Build outputs
+publish/
+*.exe
+*.dll
+*.pdb
+
+# Logs
+logs/
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Docker
+.dockerignore
+
+# Kubernetes
+*.yaml.bak
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.backup
+
+# Node modules (if any)
+node_modules/
+
+# Python (if any)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+
+# JetBrains Rider
+.idea/
+
+# VS Code
+.vscode/settings.json
+.vscode/tasks.json
+.vscode/launch.json
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Secrets
+secrets.json
+*.pfx
+*.p12
+
+# Miscellaneous
+*.swp
+*.swo
+*~

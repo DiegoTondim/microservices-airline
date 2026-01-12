@@ -1,0 +1,11 @@
+@FlightService.API_HostAddress = http://localhost:5217
+
+GET {{FlightService.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+
+GET {{FlightService.API_HostAddress}}/api/flights/search?origin=JFK&destination=LAX&departureDateFrom=2026-01-09&departureDateTo=2026-01-12&returnTrip=false
+Accept: application/json
+
+###
